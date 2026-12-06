@@ -24,18 +24,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .a-brand span{font-size:.87rem;font-weight:700;letter-spacing:-.03em;border-left:1px solid #b3c3c5;padding-left:15px}
 .a-mast nav,.inner-mast nav{display:flex;align-items:center;gap:30px;font-size:.9rem;font-weight:650}
 .a-mast a:hover,.inner-mast a:hover,.a-list-head>a:hover{color:#187580}
-.a-hero{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:center;gap:clamp(22px,4vw,64px);padding:clamp(30px,3.7vw,60px) 5.55%;background:#0b2934;color:#fff}
-.a-copy,.a-hero-album{min-width:0}
-.a-hero-album{display:block;color:inherit}
-.a-hero-photo{display:block;width:100%;height:auto;max-height:clamp(340px,37vw,580px);object-fit:contain;object-position:center}
+.a-hero{padding:clamp(36px,4.2vw,68px) 5.55%;background:#0b2934;color:#fff}
 .a-campus{color:#b9f2dd;font-size:.9rem;font-weight:650}
-.a-copy h1{margin:.18em 0 .16em;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:clamp(3.7rem,6.2vw,6.8rem);line-height:1.12;letter-spacing:-.088em;font-weight:700}
+.a-copy h1{margin:.18em 0 .16em;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:clamp(2.3rem,6vw,5.8rem);line-height:1.12;letter-spacing:-.07em;font-weight:700;word-break:keep-all}
 .a-eng{font:normal clamp(1.48rem,2.24vw,2.65rem)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.028em;color:#e1f3ee}
 .a-summary{margin-top:1.15rem!important;color:#e0e8e8;font-size:clamp(.95rem,1.16vw,1.15rem);line-height:1.75;word-break:keep-all}
-.a-figure-cap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:10px;padding-left:10px;border-left:2px solid #a2ecd2;color:#e0efed;font-size:.9rem;line-height:1.5}
-.a-photo-action{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
-.a-hero-album:hover .a-photo-action{color:#b9f2dd}
-@media(max-width:780px){.a-hero{grid-template-columns:1fr;gap:20px}.a-hero-photo{max-height:none}}
 .a-research{display:grid;grid-template-columns:minmax(180px, .8fr) minmax(0,2fr);gap:6%;padding:clamp(32px,3.7vw,65px) 5.55%;background:#f7faf8}
 .a-sec-title>span{font:italic 1.18rem/1.3 Georgia,serif;color:#246973}
 .a-sec-title h2{margin:.22em 0 0;font-size:clamp(1.75rem,2.75vw,3rem);line-height:1.18;letter-spacing:-.07em}
@@ -47,10 +40,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .a-life{padding:40px 5.55% 60px}
 .a-list-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:24px;gap:16px}
 .a-list-head>a{font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
-.a-album-row{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:19px}
-.a-album-row button{padding:0;border:0;background:none;text-align:left;color:var(--ink)}
-.a-album-row img{display:block;width:100%;height:clamp(115px,15vw,260px);object-fit:cover}
+.a-album-row{display:grid;grid-template-columns:minmax(0,1.33fr) minmax(0,.75fr) minmax(0,1.25fr);align-items:start;gap:clamp(14px,1.6vw,26px)}
+.a-album-row a{display:block;min-width:0}
+.a-album-row img{display:block;width:100%;height:auto;object-fit:contain}
 .a-album-row span{display:block;margin-top:10px;font-weight:650}
+.a-album-row a:hover span{text-decoration:underline;text-underline-offset:.25em}
 .site-foot{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #c6d1ce;padding:22px 5.55%;font-size:.83rem;color:#526269;background:#f8faf8}
 .site-foot a{text-underline-offset:3px}
 .inner-mast{border-bottom:1px solid #c8d4d3}
@@ -59,10 +53,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
   .a-mast,.inner-mast{flex-wrap:wrap;gap:15px;padding:17px 5%}.a-mast nav,.inner-mast nav{gap:20px;font-size:.86rem}.a-brand{gap:12px}
   .a-brand b{font-size:1.85rem}.a-brand span{padding-left:11px}
   .a-hero{padding:28px 5% 26px}
-  .a-copy h1{font-size:clamp(3.5rem,12vw,4.4rem)}.a-eng{font-size:clamp(1.16rem,4.05vw,1.7rem)}.a-summary{font-size:.94rem;max-width:96%}
-  .a-figure-cap{font-size:.86rem}.desktop-break{display:none}
+  .a-eng{font-size:clamp(1.16rem,4.05vw,1.7rem)}.a-summary{font-size:.94rem}
   .a-research{grid-template-columns:1fr;gap:19px;padding:31px 5%}.a-lines a{gap:8px}.a-lines span{font-size:.78rem}
-  .a-life{padding:30px 5%}.a-album-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.a-album-row button:first-child{grid-column:1/-1}.a-album-row button:first-child img{height:170px}
+  .a-life{padding:30px 5%}.a-album-row{grid-template-columns:minmax(0,1fr);gap:26px}
   .site-foot{align-items:start;flex-direction:column;gap:8px}
 }
 @media(max-width:430px){.a-mast nav,.inner-mast nav{width:100%}.a-lines span{max-width:104px}.a-lines b{font-size:1.01rem}}
@@ -70,10 +63,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .a-mast a{text-decoration:none}
 .a-mast nav a[aria-current="page"]{box-shadow:0 2px #287987}
 .a-mast nav a{padding-block:5px}
-.a-album-row a{display:block;color:inherit;text-decoration:none}
-.a-album-row a:hover span{text-decoration:underline;text-underline-offset:.25em}
-.a-album-row img{height:clamp(155px,17vw,265px);background:#e5ede9}
-.a-album-row>a:nth-child(2) img{object-position:50% 48%}
 .skip-link{position:absolute;z-index:5;top:.3rem;left:1rem;background:#fff;padding:10px 17px;transform:translateY(-145%)}
 .skip-link:focus{transform:translateY(0)}
 main:focus{outline:0}
@@ -92,7 +81,7 @@ main:focus{outline:0}
 .site-foot{padding-right:max(70px,6vw)}
 @media print{#open-edit{display:none!important}}
 @media(max-width:800px){.a-mast{padding-inline:5%;flex-wrap:wrap;gap:12px}.a-mast nav{gap:clamp(12px,2.5vw,20px);flex-wrap:wrap}}
-@media(max-width:700px){.a-results{padding:27px 5%;grid-template-columns:1fr;gap:19px}.results-links{gap:18px}.results-links h3{font-size:1.32rem}.a-mast nav{font-size:.88rem;width:100%;justify-content:space-between;gap:5px 12px}.a-album-row>a:first-child{grid-column:1/-1}.a-album-row>a:first-child img{height:185px}.a-album-row img{height:130px}.a-mast nav a{white-space:nowrap}}
+@media(max-width:700px){.a-results{padding:27px 5%;grid-template-columns:1fr;gap:19px}.results-links{gap:18px}.results-links h3{font-size:1.32rem}.a-mast nav{font-size:.88rem;width:100%;justify-content:space-between;gap:5px 12px}.a-mast nav a{white-space:nowrap}}
 
 .ehl-panel{--ehp-ink:#1c2e38;--ehp-secondary:#52626c;--ehp-line:#cdd5d5;--ehp-accent:#185c68;color:var(--ehp-ink);background:#fff;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;text-align:left}
 .ehl-panel[hidden],.ehl-panel [hidden]{display:none!important}
@@ -344,14 +333,10 @@ main:focus{outline:0}
       <div class="a-hero">
         <div class="a-copy">
           <p class="a-campus">국립금오공과대학교 토목공학전공</p>
-          <h1 id="home-heading">환경수리학<br>연구실</h1>
+          <h1 id="home-heading">환경수리학 연구실</h1>
           <p class="a-eng" lang="en">Environmental Hydraulics Laboratory</p>
-          <p class="a-summary">파도가 구조물에 부딪히는 순간부터 해안도시의 침수까지,<br class="desktop-break"> 물의 흐름을 실험하고 예측합니다.</p>
+          <p class="a-summary">파도가 구조물에 부딪히는 순간부터 해안도시의 침수까지, 물의 흐름을 실험하고 예측합니다.</p>
         </div>
-        <a class="a-hero-album" href="#gallery/19">
-          <img class="a-hero-photo" data-hero alt="2025 한국수자원학회 행사장에서 일곱 명이 함께 촬영한 단체사진" fetchpriority="high">
-          <span class="a-figure-cap"><span data-hero-caption>2025 한국수자원학회</span><span class="a-photo-action" data-hero-action>활동 앨범 보기</span></span>
-        </a>
       </div>
       <div class="a-research">
         <div class="a-sec-title"><span lang="en">Research</span><h2>주요 연구</h2></div>
@@ -1817,27 +1802,6 @@ main:focus{outline:0}
     currentPage = page;
   }
   function refreshHome() {
-    const heroAlbum = data.albums.find(album => album.photos.some(id => String(id) === "19"));
-    const cover = heroAlbum && data.photos[heroAlbum.cover];
-    const heroPhoto = document.querySelector("[data-hero]");
-    const heroLink = document.querySelector(".a-hero-album");
-    const caption = document.querySelector("[data-hero-caption]");
-    const action = document.querySelector("[data-hero-action]");
-    if (cover) {
-      const title = window.ehlDates.albumTitle(heroAlbum);
-      heroPhoto.src = cover;
-      heroPhoto.alt = title + (String(heroAlbum.cover) === "46" ? " 행사장에서 일곱 명이 함께 촬영한 단체사진" : " 활동 사진");
-      heroLink.href = "#gallery/19";
-      caption.textContent = title;
-      action.textContent = "활동 앨범 보기";
-    } else {
-      heroPhoto.src = data.researchImages.hero;
-      heroPhoto.alt = "실험수조에서 파도가 부서지는 순간";
-      heroLink.href = "#research/flow";
-      caption.textContent = "실험수조에서 관찰한 쇄파";
-      action.textContent = "연구 보기";
-    }
-    heroLink.setAttribute("aria-label",caption.textContent + " " + action.textContent);
     const container = document.getElementById("featured-albums");
     container.replaceChildren();
     for (const photoId of [25,21,9]) {
